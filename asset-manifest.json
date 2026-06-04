@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/secure-surf/static/css/main.703f719c.css",
+    "main.js": "/secure-surf/static/js/main.2e5b5673.js",
+    "static/js/453.c6f868d2.chunk.js": "/secure-surf/static/js/453.c6f868d2.chunk.js",
+    "index.html": "/secure-surf/index.html",
+    "main.703f719c.css.map": "/secure-surf/static/css/main.703f719c.css.map",
+    "main.2e5b5673.js.map": "/secure-surf/static/js/main.2e5b5673.js.map",
+    "453.c6f868d2.chunk.js.map": "/secure-surf/static/js/453.c6f868d2.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.703f719c.css",
+    "static/js/main.2e5b5673.js"
+  ]
+}
